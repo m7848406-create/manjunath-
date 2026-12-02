@@ -1,0 +1,5 @@
+#include<stdio.h>
+void maiin()
+{
+printf("Manjunath is my mothers husband");
+}
